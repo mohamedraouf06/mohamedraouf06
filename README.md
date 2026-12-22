@@ -1,5 +1,10 @@
-# 💫 About Me:
-⚡I’m a Frontend Developer with 2 years of experience. I work with HTML, CSS, JavaScript, React, and Next.js,<br>using tools like Tailwind, Bootstrap, Material UI, and Framer Motion. I’m skilled in Redux and NextAuth, and I<br>focus on improving user experience and site speed. I write clean code and stay updated with the latest tech<br>to deliver solutions that fit each project .
+# About Me
+
+I'm Mohamed AbdelRaouf, a freelance full-stack developer. I build web apps with React, Next.js, Node.js, Express, and MongoDB.
+
+I built German Academy, a video course platform for a German-language instructor, with Paymob checkout, protected video lessons, student progress tracking, and an admin dashboard. I also built FlexTrack, a Next.js dashboard for managing gym memberships.
+
+[German Academy API](https://github.com/mohamedraouf06/educatoinal_platform) · [FlexTrack](https://github.com/mohamedraouf06/Gym-Management) · [Portfolio](https://portofolio-woad-kappa.vercel.app/)
 
 
 ## 🌐 Socials:
